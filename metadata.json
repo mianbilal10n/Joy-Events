@@ -1,0 +1,6 @@
+{
+  "name": "Joy Events",
+  "description": "Event decoration and styling business in Sydney, Australia — creating beautifully styled celebrations and unforgettable moments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
